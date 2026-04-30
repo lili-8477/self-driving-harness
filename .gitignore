@@ -1,0 +1,12 @@
+.audit.log
+.jobs.log
+.tick_paused
+scripts/*/results/
+scripts/*/figures/
+results/**/*.h5ad
+results/**/*.h5
+results/**/*.bam
+results/**/*.parquet
+*.pyc
+__pycache__/
+.DS_Store
